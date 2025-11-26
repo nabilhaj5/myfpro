@@ -1,0 +1,425 @@
+/* ========== NAVIGATION ========== */
+body {
+    font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 1px;
+    background: linear-gradient(
+        90deg,
+        #3d414a,
+        /* Izquierda: gris muy claro */ #2b2e35,
+        /* Centro: gris muy oscuro, casi negro */ #101014 100% /* Derecha: negro profundo */
+    );
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* evita scroll horizontal por excesos */
+}
+
+.div-central {
+    background: blue;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal - Navegación */
+.navigation-wrapper {
+    background-color: black;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    width: 100%; /*Ocupa todo el ancho */
+    max-width: 100vw; /* Asegura que no sobrepase la pantalla */
+    margin: 0; /*Sin auto para evitar centrado */
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden; /* Para prevenir scroll horizontal */
+}
+
+/* Columnas principales dentro de la navegación */
+
+.center-column {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 80px;
+}
+
+/* Enlaces generales */
+a {
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.center-column a {
+    color: white;
+    font-size: 18px;
+}
+
+.nav-link-top a {
+    color: #e6e31b;
+    font-size: 16px;
+}
+
+.nav-link-top {
+    margin-bottom: 3px;
+}
+
+.nav-link-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.nav1-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.contenedor3,
+.contenedor4 {
+    background-color: #40404a;
+    padding: 5px 11px;
+    display: flex;
+    justify-content: center;
+    min-height: 40px;
+    box-sizing: border-box;
+    align-items: center;
+    margin-right: 15px;
+    width: 100px; /* espacio a la derecha */
+    border-radius: 3px;
+    letter-spacing: -1px;
+}
+.contenedor1 {
+    background-color: #40404a;
+    padding: 5px 11px;
+    display: flex;
+    justify-content: center;
+    min-height: 40px;
+    box-sizing: border-box;
+    align-items: center;
+    border-radius: 3px;
+}
+
+.nombre1,
+.mi-button1,
+.mi-button1 button,
+.mi-button1 i {
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor1 > *,
+.contenedor3 > *,
+.contenedor4 > * {
+    margin: 0;
+}
+
+.contenedor2 {
+    background-color: transparent;
+    /* padding: 5px 11px;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    margin-top: 10px;
+}
+
+.contenedor4 {
+    margin-right: 0; /* evitar margen derecho en último contenedor */
+}
+
+/* Otros contenedores con margen */
+.contenedor {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* Iconos dentro de botones */
+.mi-button1 i {
+    background: none;
+    background-color: transparent;
+    color: #4bce79;
+}
+/* Iconos dentro de botones */
+.mi-button i {
+    background: none;
+    background-color: transparent;
+    color: #e2e4e6;
+}
+
+/* Estilos de texto para nombres */
+.nombre {
+    font-size: 18px;
+    color: lch(70.05% 3.81 19.61);
+}
+
+.nombre1 {
+    font-size: 18px;
+    color: oklab(98.587% 0.00102 0.0002);
+}
+
+.frase-grande {
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+/* Texto grande dentro de left-column */
+.left-column p {
+    font-size: 40px;
+}
+.central .left-column {
+    color: #b7b9bd;
+    letter-spacing: -0.5px;
+}
+
+.texto-presentacion {
+    text-align: left;
+    letter-spacing: -0.5px; /* ancho máximo fijo */
+}
+
+/* Boxes */
+.box,
+.box1 {
+    border-radius: 2px;
+    padding: 1px 20px;
+    margin-left: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.box {
+    background-color: #4bce79;
+    color: #000000;
+}
+
+.box1 {
+    background-color: lch(1.98% 0.28 19.29);
+    color: white;
+}
+
+.central {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px; /* Centra horizontalmente */
+    padding: 20px; /* Espacio interno */
+    box-sizing: border-box;
+    align-items: flex-start;
+    padding-right: 0;
+    margin-bottom: 20px;
+}
+.central.cent {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Control del texto arriba de la imagen, en la derecha */
+.cent {
+    margin: 0;
+    font-size: 22px;
+    color: #6ed8fa;
+    text-align: end;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Control texto box títulos */
+.box h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    padding: 20px 30px;
+}
+/* Control texto box títulos */
+.box1 h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    padding: 20px 30px;
+}
+
+/* Contenedor flex para boxes lado a lado */
+.con-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+}
+
+/* Párrafos generales */
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra horizontalmente los hijos */
+}
+
+.texto-presentacion {
+    text-align: left; /* texto alineado a la izquierda dentro del bloque */
+    max-width: 600px; /* limita el ancho del bloque */
+    width: 100%;
+}
+
+.frase-grande {
+    font-size: 33px;
+}
+
+.cent p {
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    color: #6ed8fa;
+    letter-spacing: -0.9px;
+}
+
+.cent img {
+    max-width: 100%; /* controla tamaño relativo al contenedor */
+    height: auto;
+    display: block;
+    margin: 20px 0 0 0; /* espacio arriba */
+    align-self: flex-end; /* fuerza imagen a derecha del contenedor flex */
+}
+/* ========== NAVIGATION ========== */
+.central, .cent, .central > *, .cent > * {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100px;
+    gap: 0;
+    box-sizing: border-box; /* eliminar espacio entre elementos */
+    margin-top: 0;
+    padding: 5px 0 0 0;
+}
+
+.b1,
+.b2,
+.b3,
+.b4 {
+    flex: 1;
+    height: 55px; /* todas las cajas tienen misma altura */
+    display: flex;
+    justify-content: center; /* centra verticalmente */
+    align-items: center; /* centra horizontalmente */
+    border: 1px solid rgb(147, 144, 144);
+    padding: 0; /* solo lateral, sin padding arriba/abajo */
+    color: white;
+    margin: 0;
+    box-sizing: border-box;
+    margin-top: 0;
+    margin-bottom: 0;
+    background-color: #40404a;
+}
+
+body::-webkit-scrollbar {
+    width: 8px; /* grosor normal */
+}
+
+body::-webkit-scrollbar-track {
+    background: #2c2f34; /* fondo gris oscuro */
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #72767d; /* pulgar gris medio */
+    border-radius: 8px; /* opcional, para suavizar bordes */
+}
+
+.central .left-column {
+    flex-grow: 1; /* crece para ocupar espacio disponible */
+    max-width: 60%; /* o el porcentaje que prefieras */
+    padding-right: 10px; /* espacio entre columnas */
+    box-sizing: border-box;
+    margin-top: -40px;
+}
+
+.cent {
+    flex-grow: 1; /* también crece */
+    max-width: 40%; /* resto del porcentaje */
+    padding-left: 10px; /* espacio entre columnas */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* alinea contenido a la derecha dentro de la columna */
+}
+.navigation-wrapper .left-column {
+    flex: 0 0 auto; /* no crece ni se reduce, ocupa solo su ancho natural */
+    max-width: 50%; /* opcional, para limitar su máximo ancho */
+    padding-right: 20px; /* espacio a la derecha para separar .center-column */
+    box-sizing: border-box;
+}
+p {
+    margin-left: 80px; /* agrega espacio interno a la izquierda */
+    /* o */
+}
+.icono-mano {
+    display: inline-block; /* necesario para que funcione rotate */
+    transform: rotate(-45deg);
+    font-size: 35px;
+    color: #4bce79;
+    margin-right: 10px;
+    vertical-align: middle;
+    margin-bottom: 20px;
+}
+.texto-espaciado {
+    margin-top: -30px; /* espacio arriba, ajusta según necesites */
+}
+
+.min {
+    /* fuerza minúsculas */
+    font-family: "Montserrat", "Roboto", "Arial", sans-serif;
+    font-weight: 800;
+    /* hace el texto más pequeño */
+    letter-spacing: 0.5px; /* opcional: espacio entre letras */
+}
+
+.b1 .min,
+.b2 .min,
+.b3 .min,
+.b4 .min {
+    font-size: 15px !important;
+    font-family: "Montserrat", "Roboto", "Arial", sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.b1 .mayus,
+.b2 .mayus,
+.b3 .mayus,
+.b4 .mayus {
+    font-size: 24px !important;
+    text-transform: uppercase;
+    font-family: "Montserrat", "Roboto", "Arial", sans-serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
